@@ -1,0 +1,18 @@
+{
+  "products": [
+    {
+      "id": "58a2",
+      "title": "keyboard",
+      "price": "200000",
+      "requestId": "ikvX8mdG6tfFvxrvUXrCT",
+      "signal": {}
+    },
+    {
+      "id": "317d",
+      "title": "iphone",
+      "price": "10000000",
+      "requestId": "V7F8i-pRNrw_EHf8m0HuS",
+      "signal": {}
+    }
+  ]
+}
